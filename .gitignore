@@ -1,0 +1,7 @@
+node_modules/
+SHEET/node_modules/
+SHEET/DailySheet-win32-x64/
+*.exe
+dist/
+build/
+.env
